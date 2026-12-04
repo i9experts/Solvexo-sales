@@ -6,7 +6,7 @@
 //   node publish.js check                        -> the Page the token reaches, and whether it can read messages
 //   node publish.js recent [n]                   -> the Page's last n posts (default 30), to avoid repeats
 //   node publish.js posted-today [YYYY-MM-DD]    -> exits 0 and prints the post if today's autopilot post exists, 1 if not
-//   node publish.js post <image.png> <caption.txt>
+//   node publish.js post <image.png[,image2.png,...]> <caption.txt>   (several images = one carousel post)
 //   node publish.js inbox [hours]                -> Messenger conversations whose last message is from the customer (default 24 h)
 //   node publish.js reply-message <psid> <text.txt>
 //   node publish.js comments [days]              -> comments on recent posts with no Page reply yet (default 7 days)
@@ -89,14 +89,29 @@ async function post(imagePath, captionPath) {
   if (!caption.includes(MARK)) throw new Error(`Caption must include "${MARK}" (used to detect duplicates).`);
   if (caption.length > 2200) throw new Error('Caption is over 2,200 characters.');
   const id = await identity();
-  const form = new FormData();
-  form.append('message', caption);
-  form.append('source', new Blob([fs.readFileSync(imagePath)], { type: 'image/png' }), 'post.png');
-  form.append('published', 'true');
-  const photo = await graph('POST', `${id.pageId}/photos`, form);
+  const images = imagePath.split(',').map((x) => x.trim()).filter(Boolean);
+  const upload = async (file, published) => {
+    const form = new FormData();
+    if (published) form.append('message', caption);
+    form.append('source', new Blob([fs.readFileSync(file)], { type: 'image/png' }), 'post.png');
+    form.append('published', published ? 'true' : 'false');
+    return graph('POST', `${id.pageId}/photos`, form);
+  };
+  let postId;
+  if (images.length === 1) {
+    const photo = await upload(images[0], true);
+    postId = photo.post_id || null;
+  } else {
+    // Carousel: upload each slide unpublished, then publish one feed post with all of them attached.
+    const ids = [];
+    for (const f of images) ids.push((await upload(f, false)).id);
+    const params = new URLSearchParams({ message: caption });
+    ids.forEach((m, i) => params.append(`attached_media[${i}]`, JSON.stringify({ media_fbid: m })));
+    postId = (await graph('POST', `${id.pageId}/feed`, params)).id;
+  }
   let permalink = null;
-  if (photo.post_id) permalink = (await graph('GET', `${photo.post_id}?fields=permalink_url`).catch(() => ({}))).permalink_url || null;
-  return { page: id.pageName, facebookPhotoId: photo.id, facebookPostId: photo.post_id || null, permalink };
+  if (postId) permalink = (await graph('GET', `${postId}?fields=permalink_url`).catch(() => ({}))).permalink_url || null;
+  return { page: id.pageName, images: images.length, facebookPostId: postId, permalink };
 }
 
 // Messenger: conversations whose newest message came from the customer, within the last `hours`.
