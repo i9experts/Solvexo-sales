@@ -38,8 +38,10 @@ Facebook only for now. Messages and comments are answered by a separate schedule
    - If it prints `overflow: true` or exits 3, shorten the text and render again.
    - **Open the PNG and look at it** before publishing: no clipped text, the Urdu reads correctly, and nothing looks wrong.
 6. **Write the caption** to `out/<date>.txt`:
-   - English first: a hook line, 2–4 short lines, then a call to action ("Start your 7-day free trial at solvexo.store" or "Message us for a free 30-minute demo").
-   - A blank line, then 1–2 lines of natural Urdu.
+   - Write in the Page's own voice: **Roman Urdu** with simple English words, friendly and conversational, like the existing posts ("Apna online store… 7 din bilkul FREE, card ki zaroorat nahi"). An emoji or two is fine.
+   - A hook line, 2–4 short lines, then a call to action ("7 din free trial shuru karein: solvexo.store" or "Free 30-minute demo ke liye message karein").
+   - A blank line, then 1–2 lines in plain English for Gulf and English-speaking sellers.
+   - Don't quote prices in rupees or dollars unless today's pricing page confirms them.
    - The link `https://www.solvexo.store/?utm_source=facebook&utm_medium=social&utm_campaign=daily_post`. The caption must contain `solvexo.store`.
    - 5–8 hashtags, always `#Solvexo`, chosen from: `#OnlineStore #POS #SmallBusiness #SmallBusinessPakistan #PakistaniBusiness #KarachiBusiness #SellOnline #EcommercePakistan #ShopOwners #InstagramSellers #InventoryManagement #DigitalPakistan`.
    - Under 2,000 characters in total.

@@ -8,7 +8,7 @@ A scheduled Claude session runs this every 2 hours from 9 AM to 11 PM Pakistan t
    - `git fetch origin claude/admiring-turing-2cnnep`
    - `git checkout FETCH_HEAD -- marketing/social-autopilot product/approved-claims.md`
    - Work in `marketing/social-autopilot/`.
-2. **Messages.** Run `node publish.js inbox 24`. It lists conversations whose newest message is from the customer, so anything already answered is skipped.
+2. **Messages.** Run `node publish.js inbox 24`. (Needs the `pages_messaging` permission on the saved token; until it has it, `inbox` fails with error 200: say so in one line of the report and do comments only.) It lists conversations whose newest message is from the customer, so anything already answered is skipped.
    - For each one, read the whole thread, write a reply to `out/msg-<psid>.txt`, and send it with `node publish.js reply-message <psid> out/msg-<psid>.txt`.
    - If `inbox` fails with a permission error, report it and carry on with comments.
 3. **Comments.** Run `node publish.js comments 7`. It lists comments on recent posts that have no reply from the Page.
