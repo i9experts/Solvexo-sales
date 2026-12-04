@@ -41,7 +41,9 @@ const data = (f, type) => (cache[f] ||= `data:${type};base64,` + fs.readFileSync
 const photo = (n) => data(`photos/${n}.jpg`, 'image/jpeg');
 const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // *word* -> orange; "\n" -> line break
-const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<span class="acc">$1</span>').replace(/\n/g, '<br>');
+// ﷺ is drawn from the Nastaliq font, which is very tall: shrink it to sit inside the line.
+const saw = (s) => s.replace(/ﷺ/g, '<span style="font-family:Nastaliq;font-size:.42em;line-height:0;display:inline-block;vertical-align:.35em;margin:0 .08em">ﷺ</span>');
+const rich = (s) => saw(esc(s).replace(/\*([^*]+)\*/g, '<span class="acc">$1</span>').replace(/\n/g, '<br>'));
 const icon = (name, size, color, sw = 2) => `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="${color}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round">${ICONS[name] || ICONS.store}</svg>`;
 
 const C = { bg: '#FDF1EA', ink: '#141210', orange: '#E2704C', coral: '#F09B7C', peach: '#F8D8C9', soft: '#FBE6DB', muted: '#5A4E48', line: '#EFB79F', green: '#3DBE78', dark: '#171412' };
@@ -219,7 +221,7 @@ function page(spec, w, h, slideNo, slideCount) {
     body = `${blob(-120, -120, 420, 420, 140, C.peach)}${blob(w - 260, h - 300, 380, 380, 140, `linear-gradient(160deg,${C.coral},${C.orange})`)}
       <div class="col center" style="position:absolute;inset:0;padding:110px 100px;justify-content:center;gap:34px">
       <svg width="120" height="120" viewBox="0 0 120 120"><g fill="none" stroke="${C.orange}" stroke-width="5"><rect x="30" y="30" width="60" height="60" rx="6"/><rect x="30" y="30" width="60" height="60" rx="6" transform="rotate(45 60 60)"/><circle cx="60" cy="60" r="11"/></g></svg>
-      ${pill}<p class="quote" style="font-size:${size}px">“${esc(q)}”</p><p class="source">${esc(spec.source || '')}</p>${urdu}<div class="gap24"></div>${logo(92)}</div>`;
+      ${pill}<p class="quote" style="font-size:${size}px">“${saw(esc(q))}”</p><p class="source">${esc(spec.source || '')}</p>${urdu}<div class="gap24"></div>${logo(92)}</div>`;
   } else if (layout === 'slide') {
     body = `<div class="col" style="position:absolute;inset:0;padding:84px 80px 70px">
       <div class="row" style="gap:28px;align-items:flex-start"><p class="num">${String(slideNo).padStart(2, '0')}</p><h1 style="font-size:${Math.min(96, Math.floor(1000 / Math.max(longest, 8)))}px">${rich(spec.title)}</h1></div>
@@ -230,7 +232,7 @@ function page(spec, w, h, slideNo, slideCount) {
 ${[500, 600, 700, 800].map((wt) => `@font-face{font-family:'Jakarta';src:url(${data(`plus-jakarta-sans-latin-${wt}-normal.woff2`, 'font/woff2')}) format('woff2');font-weight:${wt}}`).join('')}
 @font-face{font-family:'Nastaliq';src:url(${data('noto-nastaliq-urdu-arabic-700-normal.woff2', 'font/woff2')}) format('woff2');font-weight:700}
 *{box-sizing:border-box;margin:0}
-body{width:${w}px;height:${h}px;overflow:hidden;font-family:'Jakarta',Arial,sans-serif;color:${C.ink};background:${dark ? C.dark : C.bg}}
+body{width:${w}px;height:${h}px;overflow:hidden;font-family:'Jakarta','Nastaliq',Arial,sans-serif;color:${C.ink};background:${dark ? C.dark : C.bg}}
 .page{position:relative;width:${w}px;height:${h}px;overflow:hidden;background:${dark ? `radial-gradient(ellipse at 20% 0%,#2a2320,${C.dark} 60%)` : `radial-gradient(ellipse at 70% 20%,#FFF7F2,${C.bg} 55%,#FBE9DF)`}}
 .col{display:flex;flex-direction:column;height:100%}
 .col.center{align-items:center;text-align:center}
