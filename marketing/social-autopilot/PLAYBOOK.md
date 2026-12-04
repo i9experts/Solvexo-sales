@@ -45,7 +45,7 @@ Facebook only for now. Messages and comments are answered by a separate schedule
 
 6. **Write the caption** to `out/<date>.txt`:
    - Write in the Page's own voice: **Roman Urdu** with simple English words, friendly and conversational, like the existing posts ("Apna online store… 7 din bilkul FREE, card ki zaroorat nahi"). An emoji or two is fine.
-   - A hook line, 2–4 short lines, then a call to action ("7 din free trial shuru karein: solvexo.store" or "Free 30-minute demo ke liye message karein").
+   - A hook line, 2–4 short lines, then a call to action ("7 din free trial shuru karein: solvexo.store" or "Free 30-minute demo ke liye message karein" or "Free demo ke liye WhatsApp karein: 0321-1167555").
    - A blank line, then 1–2 lines in plain English for Gulf and English-speaking sellers.
    - Don't quote prices in rupees or dollars unless today's pricing page confirms them.
    - The link `https://www.solvexo.store/?utm_source=facebook&utm_medium=social&utm_campaign=daily_post`. The caption must contain `solvexo.store`.
