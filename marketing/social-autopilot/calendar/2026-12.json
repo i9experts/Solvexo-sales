@@ -1,0 +1,268 @@
+{
+ "month": "2026-12",
+ "campaign": "Sell everywhere, from one place",
+ "note": "Topics are a guide. Check every fact against product/approved-claims.md on the day.",
+ "rotation": {
+  "Mon": {
+   "series": "Feature spotlight",
+   "layout": "hero",
+   "theme": "ink"
+  },
+  "Tue": {
+   "series": "Seller tip",
+   "layout": "list",
+   "theme": "sand"
+  },
+  "Wed": {
+   "series": "Before and after",
+   "layout": "compare",
+   "theme": "sand"
+  },
+  "Thu": {
+   "series": "Ask Solvexo",
+   "layout": "list",
+   "theme": "terra"
+  },
+  "Fri": {
+   "series": "Jumu'ah",
+   "layout": "quote",
+   "theme": "ink"
+  },
+  "Sat": {
+   "series": "Start today",
+   "layout": "offer",
+   "theme": "terra"
+  },
+  "Sun": {
+   "series": "How it works",
+   "layout": "list",
+   "theme": "ink"
+  }
+ },
+ "days": [
+  {
+   "date": "2026-12-04",
+   "day": "Fri",
+   "series": "Jumu'ah",
+   "layout": "quote",
+   "theme": "ink",
+   "topic": "Honest trade brings barakah: the buyer and seller who speak the truth and make things clear (Sahih al-Bukhari 2079)."
+  },
+  {
+   "date": "2026-12-05",
+   "day": "Sat",
+   "series": "Start today",
+   "layout": "offer",
+   "theme": "terra",
+   "topic": "Launch post: 7 days free, no card needed. Store builder, POS, one stock count. Check the launch offer on the pricing page first."
+  },
+  {
+   "date": "2026-12-06",
+   "day": "Sun",
+   "series": "How it works",
+   "layout": "list",
+   "theme": "ink",
+   "topic": "Your store live in 4 steps: sign up, add your logo and WhatsApp, add 5 products, share your store link."
+  },
+  {
+   "date": "2026-12-07",
+   "day": "Mon",
+   "series": "Feature spotlight",
+   "layout": "hero",
+   "theme": "ink",
+   "topic": "POS for your counter: staff PIN login, receipts, and the same stock as your online store."
+  },
+  {
+   "date": "2026-12-08",
+   "day": "Tue",
+   "series": "Seller tip",
+   "layout": "list",
+   "theme": "sand",
+   "topic": "Instagram sellers: put your store link in your bio so every order lands in one place."
+  },
+  {
+   "date": "2026-12-09",
+   "day": "Wed",
+   "series": "Before and after",
+   "layout": "compare",
+   "theme": "sand",
+   "topic": "Orders in DMs vs orders in one dashboard."
+  },
+  {
+   "date": "2026-12-10",
+   "day": "Thu",
+   "series": "Ask Solvexo",
+   "layout": "list",
+   "theme": "terra",
+   "topic": "“Do I need a website developer?” No: drag-and-drop builder with live mobile preview."
+  },
+  {
+   "date": "2026-12-11",
+   "day": "Fri",
+   "series": "Jumu'ah",
+   "layout": "quote",
+   "theme": "ink",
+   "topic": "Fair measure and honest dealing (Qur'an 83:1-3 or 4:29). Keep it short, quote exactly with reference."
+  },
+  {
+   "date": "2026-12-12",
+   "day": "Sat",
+   "series": "Start today",
+   "layout": "offer",
+   "theme": "terra",
+   "topic": "12.12 sale day: create a discount code for your regulars in minutes. Then 7 days free to try it."
+  },
+  {
+   "date": "2026-12-13",
+   "day": "Sun",
+   "series": "How it works",
+   "layout": "list",
+   "theme": "ink",
+   "topic": "Track what sells: sales reports show revenue, best sellers and customers."
+  },
+  {
+   "date": "2026-12-14",
+   "day": "Mon",
+   "series": "Feature spotlight",
+   "layout": "hero",
+   "theme": "ink",
+   "topic": "Your own store link: yourstore.solvexo.store, mobile-friendly, no coding."
+  },
+  {
+   "date": "2026-12-15",
+   "day": "Tue",
+   "series": "Seller tip",
+   "layout": "list",
+   "theme": "sand",
+   "topic": "Winter sellers (clothing, shawls, jackets): photograph best sellers in daylight, one clear photo each."
+  },
+  {
+   "date": "2026-12-16",
+   "day": "Wed",
+   "series": "Before and after",
+   "layout": "compare",
+   "theme": "sand",
+   "topic": "Stock counted by memory vs one stock count for shop and online."
+  },
+  {
+   "date": "2026-12-17",
+   "day": "Thu",
+   "series": "Ask Solvexo",
+   "layout": "list",
+   "theme": "terra",
+   "topic": "“Is there commission on my sales?” 0% on cash on delivery, bank transfer and in-store sales."
+  },
+  {
+   "date": "2026-12-18",
+   "day": "Fri",
+   "series": "Jumu'ah",
+   "layout": "quote",
+   "theme": "ink",
+   "topic": "Allah has permitted trade (Qur'an 2:275): earn with honesty."
+  },
+  {
+   "date": "2026-12-19",
+   "day": "Sat",
+   "series": "Start today",
+   "layout": "offer",
+   "theme": "terra",
+   "topic": "No card needed to start: 7 days free. Build your store this weekend."
+  },
+  {
+   "date": "2026-12-20",
+   "day": "Sun",
+   "series": "How it works",
+   "layout": "list",
+   "theme": "ink",
+   "topic": "Running a shop with staff: give each person a PIN, see every sale and receipt."
+  },
+  {
+   "date": "2026-12-21",
+   "day": "Mon",
+   "series": "Feature spotlight",
+   "layout": "hero",
+   "theme": "ink",
+   "topic": "Loyalty points and discount codes: turn first-time buyers into regulars."
+  },
+  {
+   "date": "2026-12-22",
+   "day": "Tue",
+   "series": "Seller tip",
+   "layout": "list",
+   "theme": "sand",
+   "topic": "Reply fast: a buyer who waits an hour has often bought elsewhere. Keep your WhatsApp on your store."
+  },
+  {
+   "date": "2026-12-23",
+   "day": "Wed",
+   "series": "Before and after",
+   "layout": "compare",
+   "theme": "sand",
+   "topic": "Notebook orders vs a clean order list with customer details."
+  },
+  {
+   "date": "2026-12-24",
+   "day": "Thu",
+   "series": "Ask Solvexo",
+   "layout": "list",
+   "theme": "terra",
+   "topic": "“Can I use POS without an online store?” Yes, POS works on its own."
+  },
+  {
+   "date": "2026-12-25",
+   "day": "Fri",
+   "series": "Jumu'ah",
+   "layout": "quote",
+   "theme": "ink",
+   "topic": "Jumu'ah, and Quaid Day: a respectful line on honesty and hard work. No political content."
+  },
+  {
+   "date": "2026-12-26",
+   "day": "Sat",
+   "series": "Start today",
+   "layout": "offer",
+   "theme": "terra",
+   "topic": "Weekend start: 7 days free, store live straight away after onboarding."
+  },
+  {
+   "date": "2026-12-27",
+   "day": "Sun",
+   "series": "How it works",
+   "layout": "list",
+   "theme": "ink",
+   "topic": "Gift cards for occasions: let customers gift your shop."
+  },
+  {
+   "date": "2026-12-28",
+   "day": "Mon",
+   "series": "Feature spotlight",
+   "layout": "hero",
+   "theme": "ink",
+   "topic": "Year-end: check your best sellers in the reports and plan January stock."
+  },
+  {
+   "date": "2026-12-29",
+   "day": "Tue",
+   "series": "Seller tip",
+   "layout": "list",
+   "theme": "sand",
+   "topic": "Five things every product listing needs: name, clear photo, price, stock, short description."
+  },
+  {
+   "date": "2026-12-30",
+   "day": "Wed",
+   "series": "Before and after",
+   "layout": "compare",
+   "theme": "sand",
+   "topic": "Year-end stock count by hand vs stock that is always up to date."
+  },
+  {
+   "date": "2026-12-31",
+   "day": "Thu",
+   "series": "Ask Solvexo",
+   "layout": "list",
+   "theme": "terra",
+   "topic": "“How do I start?” Go to solvexo.store, start the 7-day free trial, add your first products."
+  }
+ ]
+}
