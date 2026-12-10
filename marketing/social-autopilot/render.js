@@ -119,6 +119,40 @@ const bubble = (x, y, w, dark) => abs(x, y, w, w * 0.42, `<div style="position:a
 const softSquare = (x, y, s, ic = 'ne') => abs(x, y, s, s, ic === 'ne' ? arrowNE(s * 0.5, '#FFFFFF', 0.85) : arrowUp(s * 0.5, '#FFFFFF', 0.85), `border-radius:${s * 0.24}px;background:linear-gradient(145deg,#F7C3AE,#F9D8CA);display:flex;align-items:center;justify-content:center`);
 const podium = (x, y, w) => abs(x, y, w, w * 0.2, `<div style="position:absolute;left:0;top:${w * 0.05}px;width:100%;height:${w * 0.13}px;border-radius:0 0 50% 50% / 0 0 60% 60%;background:linear-gradient(90deg,#D4603E,#E07450 50%,#C9583A)"></div><div style="position:absolute;left:0;top:0;width:100%;height:${w * 0.11}px;border-radius:50%;background:linear-gradient(180deg,#F0906F,#E57A56)"></div>`, `filter:drop-shadow(0 26px 30px rgba(150,70,40,.25))`);
 
+// ---------- niche storefronts (assets/niches.json) ----------
+const NICHES = JSON.parse(fs.readFileSync(A('niches.json'), 'utf8'));
+const img = (ph, pos, extra = '') => `<img src="${photo(ph)}" style="width:100%;height:100%;object-fit:cover;object-position:${pos || '50% 50%'};${extra}">`;
+const storeLogo = (n, s) => `<div style="width:${s}px;height:${s}px;border-radius:50%;background:${C.ink};color:#FBF4EF;display:flex;align-items:center;justify-content:center;font-size:${s * 0.48}px;font-weight:800">${esc(n.store[0])}</div>`;
+// Desktop store page inside a browser window.
+const storeDesktop = (x, y, w, h, n) => abs(x, y, w, h, `
+  <div style="height:${w * 0.05}px;background:#F3EEEA;display:flex;align-items:center;gap:${w * 0.012}px;padding:0 ${w * 0.025}px">
+    ${['#F2665A', '#F5BE4F', '#5CC461'].map((c) => `<span style="width:${w * 0.016}px;height:${w * 0.016}px;border-radius:50%;background:${c}"></span>`).join('')}
+    <span style="margin-left:${w * 0.03}px;flex:1;height:${w * 0.026}px;border-radius:99px;background:#fff;font-size:${w * 0.017}px;color:#8A7F79;display:flex;align-items:center;padding-left:${w * 0.015}px">${esc(n.store.toLowerCase().replace(/[^a-z]/g, ''))}.solvexo.store</span></div>
+  <div style="height:${w * 0.075}px;display:flex;align-items:center;justify-content:space-between;padding:0 ${w * 0.035}px;border-bottom:1px solid #EFE7E2">
+    <div style="display:flex;align-items:center;gap:${w * 0.014}px">${storeLogo(n, w * 0.042)}<p style="font-size:${w * 0.024}px;font-weight:800;letter-spacing:.12em">${esc(n.store)}</p></div>
+    <div style="display:flex;gap:${w * 0.03}px">${n.nav.map((t) => `<p style="font-size:${w * 0.019}px;font-weight:600;color:#3B322D">${esc(t)}</p>`).join('')}</div>
+    <div style="display:flex;gap:${w * 0.02}px;align-items:center">${icon('search', w * 0.026, C.ink, 1.8)}${icon('shopping-cart', w * 0.028, C.ink, 1.8)}</div></div>
+  <div style="position:relative;height:${h * 0.38}px;overflow:hidden">${img(n.hero.photo, n.hero.pos)}
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,14,10,.62),rgba(20,14,10,0) 65%)"></div>
+    <div style="position:absolute;left:${w * 0.05}px;top:50%;transform:translateY(-50%);color:#fff">
+      <p style="font-size:${w * 0.018}px;font-weight:700;letter-spacing:.18em;opacity:.85">NEW SEASON</p>
+      <p style="font-size:${w * 0.052}px;font-weight:800;letter-spacing:-.03em;line-height:1.05;margin:${w * 0.01}px 0 ${w * 0.02}px">${esc(n.hero.title)}</p>
+      <span style="display:inline-block;background:#fff;color:${C.ink};font-size:${w * 0.018}px;font-weight:700;padding:${w * 0.011}px ${w * 0.026}px;border-radius:99px">${esc(n.hero.cta)}</span></div></div>
+  <div style="display:flex;gap:${w * 0.012}px;padding:${w * 0.022}px ${w * 0.035}px ${w * 0.012}px">${n.chips.map((c, i) => `<span style="font-size:${w * 0.016}px;font-weight:600;padding:${w * 0.007}px ${w * 0.018}px;border-radius:99px;${i ? 'background:#F4EFEB;color:#4A403B' : `background:${C.ink};color:#fff`}">${esc(c)}</span>`).join('')}</div>
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:${w * 0.018}px;padding:${w * 0.012}px ${w * 0.035}px">${n.products.slice(0, 4).map((pr) => `<div>
+    <div style="height:${h * 0.24}px;border-radius:${w * 0.012}px;overflow:hidden;background:#F4EFEB">${img(pr.photo, pr.pos)}</div>
+    <p style="font-size:${w * 0.017}px;font-weight:700;margin-top:${w * 0.01}px;white-space:nowrap;overflow:hidden">${esc(pr.name)}</p>
+    <p style="font-size:${w * 0.017}px;font-weight:600;color:${C.orange}">${esc(pr.price)}</p></div>`).join('')}</div>`,
+  `border-radius:${w * 0.022}px;background:#FFFDFB;overflow:hidden;box-shadow:0 34px 70px rgba(70,35,20,.24),0 8px 20px rgba(70,35,20,.10)`);
+// Mobile store screen for the phone mockup.
+const storeMobile = (n) => (w, h) => `
+  <div style="height:${w * 0.2}px;margin-top:${w * 0.14}px;padding:0 ${w * 0.06}px;display:flex;align-items:center;justify-content:space-between">${hamburger(w * 0.08)}<div style="display:flex;align-items:center;gap:${w * 0.03}px">${storeLogo(n, w * 0.1)}<p style="font-size:${w * 0.05}px;font-weight:800;letter-spacing:.1em">${esc(n.store)}</p></div>${icon('shopping-cart', w * 0.08, C.ink, 1.8)}</div>
+  <div style="position:relative;margin:0 ${w * 0.05}px;height:${h * 0.3}px;border-radius:${w * 0.05}px;overflow:hidden">${img(n.hero.photo, n.hero.pos)}<div style="position:absolute;inset:0;background:linear-gradient(0deg,rgba(20,14,10,.6),rgba(20,14,10,0) 60%)"></div><p style="position:absolute;left:${w * 0.06}px;bottom:${w * 0.05}px;color:#fff;font-size:${w * 0.075}px;font-weight:800;letter-spacing:-.02em;line-height:1.05">${esc(n.hero.title)}</p></div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:${w * 0.04}px;padding:${w * 0.05}px">${n.products.slice(0, 4).map((pr) => `<div><div style="height:${h * 0.17}px;border-radius:${w * 0.04}px;overflow:hidden;background:#F4EFEB">${img(pr.photo, pr.pos)}</div><p style="font-size:${w * 0.045}px;font-weight:700;margin-top:${w * 0.02}px;white-space:nowrap;overflow:hidden">${esc(pr.name)}</p><p style="font-size:${w * 0.045}px;font-weight:700;color:${C.orange}">${esc(pr.price)}</p></div>`).join('')}</div>`;
+const badge = (x, y, ic, text, sub) => abs(x, y, 'auto', 'auto', `<div style="width:max-content;display:flex;align-items:center;gap:16px;background:#FFFDFB;border-radius:22px;padding:16px 24px 16px 16px;box-shadow:0 20px 40px rgba(90,45,25,.20);white-space:nowrap">
+  <div style="flex:0 0 auto;width:56px;height:56px;border-radius:16px;background:${ic === 'check' ? C.green : C.orange};display:flex;align-items:center;justify-content:center">${icon(ic, 30, '#fff', 2.4)}</div>
+  <div><p style="font-size:24px;font-weight:800;letter-spacing:-.01em">${esc(text)}</p>${sub ? `<p style="font-size:19px;font-weight:600;color:${C.muted}">${esc(sub)}</p>` : ''}</div></div>`);
+
 // Scenes are drawn on a 900 x 760 board and scaled to fit the space the layout gives them.
 const SCENES = {
   'store-duo': (n) => [
@@ -159,6 +193,16 @@ const SCENES = {
     laptop(30, 120, 720, 440, n),
     phone(660, 230, 200, 400, S.store(n)),
   ].join(''),
+  storefront: (nm, spec) => {
+    const n = NICHES[spec.niche] || Object.values(NICHES)[0];
+    return [
+      blob(560, 470, 340, 270, 110, `linear-gradient(160deg,${C.coral},${C.orange})`),
+      storeDesktop(0, 70, 700, 520, n),
+      phone(640, 170, 250, 520, storeMobile(n)),
+      badge(20, 620, 'check', 'New order', 'Cash on Delivery'),
+      badge(420, 10, 'link', `${n.store.toLowerCase().replace(/[^a-z]/g, '')}.solvexo.store`, ''),
+    ].join('');
+  },
   karachi: () => abs(0, 0, 900, 760, `<img src="${photo('karachi-shops')}" style="width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 55% 52%,#000 62%,transparent 100%)">`),
 };
 
@@ -167,7 +211,7 @@ function page(spec, w, h, slideNo, slideCount) {
   const fmt = spec.format || 'portrait';
   const layout = spec.layout || 'stack';
   const name = spec.storeName || 'DEMO STORE';
-  const scene = SCENES[spec.scene] ? SCENES[spec.scene](name) : '';
+  const scene = SCENES[spec.scene] ? SCENES[spec.scene](name, spec) : '';
   const logo = (hgt, light) => `<img class="logo" src="${data(light ? 'logo-light.png' : 'logo-dark.png', 'image/png')}" style="height:${hgt}px" alt="Solvexo">`;
   const pill = spec.pill ? `<p class="pill">${esc(spec.pill)}</p>` : '';
   const eyebrow = spec.eyebrow ? `<div class="eyebrow"><span></span><p>${esc(spec.eyebrow)}</p><span></span></div>` : '';
@@ -179,7 +223,7 @@ function page(spec, w, h, slideNo, slideCount) {
   const longest = Math.max(...T.split('\n').map((l) => l.length), 1);
   let body = '';
   if (layout === 'stack') {
-    const size = Math.min(fmt === 'story' ? 132 : 124, Math.floor(1700 / Math.max(longest, 9)));
+    const size = Math.min(spec.scene === 'storefront' ? 104 : fmt === 'story' ? 132 : 124, Math.floor(1700 / Math.max(longest, 9)));
     body = `<div class="col center" style="padding:${fmt === 'square' ? 60 : 72}px 70px 64px">
       ${logo(fmt === 'square' ? 96 : 118)}
       <div class="gap16"></div>${pill}${eyebrow}

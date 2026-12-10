@@ -1,0 +1,17 @@
+{
+ "fashion": {
+  "label": "FASHION BOUTIQUE",
+  "store": "NOOR STUDIO",
+  "nav": ["New In", "Women", "Bags", "Shoes"],
+  "hero": { "photo": "lifestyle", "pos": "50% 60%", "title": "The Winter Edit", "cta": "Shop now" },
+  "chips": ["All", "Kurtas", "Bags", "Shoes", "Sale"],
+  "products": [
+   { "photo": "tote", "pos": "50% 50%", "name": "Canvas Tote", "price": "Rs 2,450" },
+   { "photo": "niches/fashion/rack", "pos": "30% 40%", "name": "Winter Jacket", "price": "Rs 6,900" },
+   { "photo": "lifestyle", "pos": "20% 85%", "name": "Knit Sweater", "price": "Rs 3,200" },
+   { "photo": "lifestyle", "pos": "90% 92%", "name": "White Sneakers", "price": "Rs 4,500" }
+  ],
+  "headline": "Your *boutique*,\nonline.",
+  "sub": "Kurtas, bags, shoes: your own store with COD, in one link."
+ }
+}
