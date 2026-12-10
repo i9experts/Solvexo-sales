@@ -1,17 +1,242 @@
 {
+ "_note": "Demo stores for niche showcase posts. Photos live in assets/photos/niches/<niche>/ as 1.jpg ... 8.jpg (hero.jpg for the banner). A niche is ready when its hero.jpg and at least 4 product photos exist. Prices are demo prices for a fictional store, never Solvexo prices.",
  "fashion": {
   "label": "FASHION BOUTIQUE",
   "store": "NOOR STUDIO",
-  "nav": ["New In", "Women", "Bags", "Shoes"],
-  "hero": { "photo": "lifestyle", "pos": "50% 60%", "title": "The Winter Edit", "cta": "Shop now" },
-  "chips": ["All", "Kurtas", "Bags", "Shoes", "Sale"],
+  "nav": [
+   "New In",
+   "Women",
+   "Bags",
+   "Shoes"
+  ],
+  "hero": {
+   "photo": "lifestyle",
+   "pos": "50% 60%",
+   "title": "The Winter Edit",
+   "cta": "Shop now"
+  },
+  "chips": [
+   "All",
+   "Kurtas",
+   "Bags",
+   "Shoes",
+   "Sale"
+  ],
   "products": [
-   { "photo": "tote", "pos": "50% 50%", "name": "Canvas Tote", "price": "Rs 2,450" },
-   { "photo": "niches/fashion/rack", "pos": "30% 40%", "name": "Winter Jacket", "price": "Rs 6,900" },
-   { "photo": "lifestyle", "pos": "20% 85%", "name": "Knit Sweater", "price": "Rs 3,200" },
-   { "photo": "lifestyle", "pos": "90% 92%", "name": "White Sneakers", "price": "Rs 4,500" }
+   {
+    "photo": "tote",
+    "pos": "50% 50%",
+    "name": "Canvas Tote",
+    "price": "Rs 2,450"
+   },
+   {
+    "photo": "niches/fashion/rack",
+    "pos": "30% 40%",
+    "name": "Winter Jacket",
+    "price": "Rs 6,900"
+   },
+   {
+    "photo": "lifestyle",
+    "pos": "20% 85%",
+    "name": "Knit Sweater",
+    "price": "Rs 3,200"
+   },
+   {
+    "photo": "lifestyle",
+    "pos": "90% 92%",
+    "name": "White Sneakers",
+    "price": "Rs 4,500"
+   }
   ],
   "headline": "Your *boutique*,\nonline.",
   "sub": "Kurtas, bags, shoes: your own store with COD, in one link."
+ },
+ "clothing": {
+  "label": "CLOTHING & ABAYAS",
+  "store": "NOOR STUDIO",
+  "nav": [
+   "New In",
+   "Abayas",
+   "Kurtas",
+   "Hijabs"
+  ],
+  "hero": {
+   "photo": "niches/clothing/hero",
+   "pos": "50% 40%",
+   "title": "Eid Collection",
+   "cta": "Shop now"
+  },
+  "chips": [
+   "All",
+   "Abayas",
+   "Kurtas",
+   "Hijabs",
+   "Sale"
+  ],
+  "products": [
+   {
+    "photo": "niches/clothing/1",
+    "name": "Classic Black Abaya",
+    "price": "Rs 6,500"
+   },
+   {
+    "photo": "niches/clothing/2",
+    "name": "Embroidered Kurta",
+    "price": "Rs 4,200"
+   },
+   {
+    "photo": "niches/clothing/3",
+    "name": "Chiffon Hijab",
+    "price": "Rs 1,200"
+   },
+   {
+    "photo": "niches/clothing/4",
+    "name": "Lawn 3-Piece",
+    "price": "Rs 5,800"
+   }
+  ],
+  "headline": "Your *boutique*,\nonline.",
+  "sub": "Abayas, kurtas, hijabs: your own store with COD, in one link."
+ },
+ "beauty": {
+  "label": "BEAUTY & COSMETICS",
+  "store": "GLOW HOUSE",
+  "nav": [
+   "Skincare",
+   "Makeup",
+   "Fragrance",
+   "Gifts"
+  ],
+  "hero": {
+   "photo": "niches/beauty/hero",
+   "pos": "50% 50%",
+   "title": "Glow Season",
+   "cta": "Shop now"
+  },
+  "chips": [
+   "All",
+   "Skincare",
+   "Makeup",
+   "Attar",
+   "Sets"
+  ],
+  "products": [
+   {
+    "photo": "niches/beauty/1",
+    "name": "Vitamin C Serum",
+    "price": "Rs 2,850"
+   },
+   {
+    "photo": "niches/beauty/2",
+    "name": "Matte Lipstick",
+    "price": "Rs 1,450"
+   },
+   {
+    "photo": "niches/beauty/3",
+    "name": "Oud Attar",
+    "price": "Rs 3,900"
+   },
+   {
+    "photo": "niches/beauty/4",
+    "name": "Gift Set",
+    "price": "Rs 4,750"
+   }
+  ],
+  "headline": "Your *beauty* brand,\nonline.",
+  "sub": "Skincare, makeup, attar: loyalty points for your regulars."
+ },
+ "grocery": {
+  "label": "GROCERY & BAKERY",
+  "store": "FRESH MART",
+  "nav": [
+   "Fresh",
+   "Bakery",
+   "Pantry",
+   "Deals"
+  ],
+  "hero": {
+   "photo": "niches/grocery/hero",
+   "pos": "50% 50%",
+   "title": "Fresh Today",
+   "cta": "Order now"
+  },
+  "chips": [
+   "All",
+   "Fruit",
+   "Bakery",
+   "Dairy",
+   "Snacks"
+  ],
+  "products": [
+   {
+    "photo": "niches/grocery/1",
+    "name": "Fresh Bread",
+    "price": "Rs 180"
+   },
+   {
+    "photo": "niches/grocery/2",
+    "name": "Chocolate Cake",
+    "price": "Rs 1,600"
+   },
+   {
+    "photo": "niches/grocery/3",
+    "name": "Basmati Rice 5kg",
+    "price": "Rs 2,300"
+   },
+   {
+    "photo": "niches/grocery/4",
+    "name": "Mixed Fruit Box",
+    "price": "Rs 950"
+   }
+  ],
+  "headline": "Your *dukaan*,\nonline.",
+  "sub": "Counter POS and an online store, one stock count."
+ },
+ "mobile": {
+  "label": "MOBILE & ACCESSORIES",
+  "store": "GADGET POINT",
+  "nav": [
+   "Chargers",
+   "Cases",
+   "Audio",
+   "Watches"
+  ],
+  "hero": {
+   "photo": "niches/mobile/hero",
+   "pos": "50% 50%",
+   "title": "New Arrivals",
+   "cta": "Shop now"
+  },
+  "chips": [
+   "All",
+   "Chargers",
+   "Cases",
+   "Earbuds",
+   "Watches"
+  ],
+  "products": [
+   {
+    "photo": "niches/mobile/1",
+    "name": "Fast Charger 25W",
+    "price": "Rs 1,850"
+   },
+   {
+    "photo": "niches/mobile/2",
+    "name": "Wireless Earbuds",
+    "price": "Rs 3,400"
+   },
+   {
+    "photo": "niches/mobile/3",
+    "name": "Smart Watch",
+    "price": "Rs 6,200"
+   },
+   {
+    "photo": "niches/mobile/4",
+    "name": "Phone Case",
+    "price": "Rs 850"
+   }
+  ],
+  "headline": "Your *mobile shop*,\nonline.",
+  "sub": "Hundreds of items, every sale recorded, shop and online."
  }
 }

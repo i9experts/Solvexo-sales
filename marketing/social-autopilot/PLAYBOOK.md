@@ -55,6 +55,16 @@ Facebook only for now. Messages and comments are answered by a separate schedule
    - If publishing fails, run `node publish.js posted-today` before trying again: never create a duplicate post.
 8. **Report** the post link, the headline and anything that went wrong.
 
+
+## Store showcase posts (when ready)
+
+Read `SELLER-SHOWCASE.md`. When a niche in `assets/niches.json` is ready (its hero photo and at least 4 product photos exist), use it on **Monday and Wednesday** in place of that day's series:
+
+- Layout `stack`, format `portrait`, scene `storefront`, `niche` = the preset key, `pill` = the preset's `label`, eyebrow "STORES ON SOLVEXO", title = the preset's `headline`, cta "Build yours on Solvexo".
+- Rotate niches so the same one isn't used twice in a row.
+- Caption: speak to that niche's sellers ("Boutique chalate hain?"), say what their store gets (store link, COD, POS, one stock count), and add one line making clear it's an example store.
+- A real seller from `assets/sellers.json` may replace a demo store only when the entry records their permission.
+
 ## Rules
 
 - **Brand.** Peach background #FDF1EA, orange #E2704C, coral #F09B7C, near-black #141210. Font: Plus Jakarta Sans (embedded). Tagline: "Create. Sell. Manage. Grow." Tone: friendly, clear and practical, for shop owners and online sellers in Pakistan and the Gulf.
