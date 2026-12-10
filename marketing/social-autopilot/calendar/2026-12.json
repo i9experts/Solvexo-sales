@@ -19,9 +19,9 @@
    "scene": "dm-to-store / order-flow"
   },
   "Thu": {
-   "series": "Ask Solvexo",
-   "layout": "question or split",
-   "scene": "any"
+   "series": "Real store spotlight",
+   "layout": "stack",
+   "scene": "realstore (mpublishers)"
   },
   "Fri": {
    "series": "Jumu'ah",
@@ -91,10 +91,10 @@
   {
    "date": "2026-12-10",
    "day": "Thu",
-   "series": "Ask Solvexo",
-   "layout": "question or split",
-   "topic": "“Do I need a website developer?” No: drag-and-drop builder with live mobile preview.",
-   "scene": "any"
+   "series": "Real store spotlight",
+   "layout": "stack",
+   "topic": "Real store on Solvexo: M.Publishers (mpublishers.com), school books Pre-K to Primary. Show real products and prices.",
+   "scene": "realstore (mpublishers)"
   },
   {
    "date": "2026-12-11",
@@ -147,10 +147,10 @@
   {
    "date": "2026-12-17",
    "day": "Thu",
-   "series": "Ask Solvexo",
-   "layout": "question or split",
-   "topic": "“Is there commission on my sales?” 0% on cash on delivery, bank transfer and in-store sales.",
-   "scene": "any"
+   "series": "Real store spotlight",
+   "layout": "stack",
+   "topic": "Real store on Solvexo: M.Publishers (mpublishers.com), school books Pre-K to Primary. Show real products and prices.",
+   "scene": "realstore (mpublishers)"
   },
   {
    "date": "2026-12-18",
@@ -203,10 +203,10 @@
   {
    "date": "2026-12-24",
    "day": "Thu",
-   "series": "Ask Solvexo",
-   "layout": "question or split",
-   "topic": "“Can I use POS without an online store?” Yes, POS works on its own.",
-   "scene": "any"
+   "series": "Real store spotlight",
+   "layout": "stack",
+   "topic": "Real store on Solvexo: M.Publishers (mpublishers.com), school books Pre-K to Primary. Show real products and prices.",
+   "scene": "realstore (mpublishers)"
   },
   {
    "date": "2026-12-25",
@@ -259,10 +259,10 @@
   {
    "date": "2026-12-31",
    "day": "Thu",
-   "series": "Ask Solvexo",
-   "layout": "question or split",
-   "topic": "“How do I start?” Go to solvexo.store, start the 7-day free trial, add your first products.",
-   "scene": "any"
+   "series": "Real store spotlight",
+   "layout": "stack",
+   "topic": "Real store on Solvexo: M.Publishers (mpublishers.com), school books Pre-K to Primary. Show real products and prices.",
+   "scene": "realstore (mpublishers)"
   }
  ]
 }

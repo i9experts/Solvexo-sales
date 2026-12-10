@@ -203,6 +203,19 @@ const SCENES = {
       badge(420, 10, 'link', `${n.store.toLowerCase().replace(/[^a-z]/g, '')}.solvexo.store`, ''),
     ].join('');
   },
+  realstore: (nm, spec) => {
+    const sel = (JSON.parse(fs.readFileSync(A('sellers.json'), 'utf8')).sellers || []).find((x) => x.key === spec.seller);
+    if (!sel) throw new Error(`Seller "${spec.seller}" is not in assets/sellers.json (permission is required).`);
+    const page = spec.page || 'books';
+    const shot = (f) => `<img src="${photo(`sellers/${sel.key}/${f}`)}" style="width:100%;height:100%;object-fit:cover;object-position:50% 0">`;
+    return [
+      blob(560, 430, 340, 300, 110, `linear-gradient(160deg,${C.coral},${C.orange})`),
+      abs(0, 60, 720, 486, `<div style="height:36px;background:#F3EEEA;display:flex;align-items:center;gap:9px;padding:0 16px">${['#F2665A', '#F5BE4F', '#5CC461'].map((c) => `<span style="width:11px;height:11px;border-radius:50%;background:${c}"></span>`).join('')}<span style="margin-left:18px;flex:1;height:20px;border-radius:99px;background:#fff;font-size:13px;color:#8A7F79;display:flex;align-items:center;padding-left:12px">${esc(sel.domain)}</span></div><div style="height:450px">${shot(`${page}-desktop`)}</div>`, 'border-radius:16px;background:#FFFDFB;overflow:hidden;box-shadow:0 34px 70px rgba(70,35,20,.24),0 8px 20px rgba(70,35,20,.10)'),
+      phone(640, 170, 250, 530, () => `<div style="width:100%;height:100%;padding-top:26px">${shot(`${page}-mobile`)}</div>`),
+      badge(30, 600, 'check', 'Live store', 'Powered by Solvexo'),
+      badge(360, 0, 'link', sel.domain, ''),
+    ].join('');
+  },
   karachi: () => abs(0, 0, 900, 760, `<img src="${photo('karachi-shops')}" style="width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 72% 70% at 55% 52%,#000 62%,transparent 100%)">`),
 };
 
@@ -223,7 +236,7 @@ function page(spec, w, h, slideNo, slideCount) {
   const longest = Math.max(...T.split('\n').map((l) => l.length), 1);
   let body = '';
   if (layout === 'stack') {
-    const size = Math.min(spec.scene === 'storefront' ? 104 : fmt === 'story' ? 132 : 124, Math.floor(1700 / Math.max(longest, 9)));
+    const size = Math.min(['storefront', 'realstore'].includes(spec.scene) ? 100 : fmt === 'story' ? 132 : 124, Math.floor(1700 / Math.max(longest, 9)));
     body = `<div class="col center" style="padding:${fmt === 'square' ? 60 : 72}px 70px 64px">
       ${logo(fmt === 'square' ? 96 : 118)}
       <div class="gap16"></div>${pill}${eyebrow}

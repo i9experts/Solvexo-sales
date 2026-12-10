@@ -1,1 +1,33 @@
-{ "_note": "Real Solvexo sellers who gave written permission to be featured. Add one entry per seller; only these may appear in posts.", "sellers": [] }
+{
+ "_note": "Real Solvexo sellers who gave written permission to be featured. Add one entry per seller; only these may appear in posts.",
+ "sellers": [
+  {
+   "key": "mpublishers",
+   "store": "M.Publishers",
+   "niche": "Books & education",
+   "domain": "mpublishers.com",
+   "link": "https://www.mpublishers.com/",
+   "about": "Educational publisher: Pre-K to Primary books, Hadith series, workbooks; school and bulk ordering.",
+   "products": [
+    {
+     "name": "Phonics Workbook (PreK-1)",
+     "price": "Rs 390"
+    },
+    {
+     "name": "My First Maths",
+     "price": "Rs 450"
+    },
+    {
+     "name": "Letter Learning Workbook (PreK-1)",
+     "price": "Rs 390"
+    }
+   ],
+   "permission": {
+    "by": "Owner (M.Publishers is the founder's own company)",
+    "date": "2026-12-10",
+    "how": "Owner shared the store for showcase posts in the Solvexo sales chat"
+   },
+   "captured": "2026-12-10"
+  }
+ ]
+}
