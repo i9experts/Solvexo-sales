@@ -27,7 +27,60 @@
     "date": "2026-12-10",
     "how": "Owner shared the store for showcase posts in the Solvexo sales chat"
    },
-   "captured": "2026-12-10"
+   "captured": "2026-12-10",
+   "pages": {
+    "books": {
+     "desktop": "books-desktop",
+     "mobile": "books-mobile"
+    },
+    "home": {
+     "desktop": "home-desktop",
+     "mobile": "home-mobile"
+    }
+   }
+  },
+  {
+   "key": "amarawears",
+   "store": "Amara Wears",
+   "niche": "Modest fashion",
+   "domain": "amarawears.com",
+   "link": "https://amarawears.com/",
+   "about": "Modest fashion for the whole family (\"Unveil Your Style\"): abayas, hijabs, kurtas, prayer wear, Eid and Umrah sets, and smart Islamic accessories.",
+   "pages": {
+    "home": {
+     "desktop": "home-desktop",
+     "mobile": "home-mobile"
+    },
+    "products": {
+     "desktop": "products-desktop",
+     "mobile": "home-mobile"
+    }
+   },
+   "products": [
+    {
+     "name": "Personalized Signature Hijab",
+     "price": "Rs 1,200"
+    },
+    {
+     "name": "Midnight Bloom Embroidered Abaya",
+     "price": "Rs 5,000"
+    },
+    {
+     "name": "Premium Embroidered Prayer Jubba & Cap Set",
+     "price": "Rs 5,600"
+    },
+    {
+     "name": "Elegant Family Matching Eid & Umrah Outfit Set",
+     "price": "Rs 20,000"
+    }
+   ],
+   "notes": "Prices as shown on 11 Dec 2026; some items show a sale price, so re-check before quoting. Don't use the seller's personal phone or email from the site.",
+   "permission": {
+    "by": "Solvexo owner, who asked to feature the store on 11 Dec 2026",
+    "date": "2026-12-11",
+    "how": "Instruction in the Solvexo sales chat; seller was already welcomed publicly on the Solvexo Page on 10 Nov 2026"
+   },
+   "captured": "2026-12-11"
   }
  ]
 }

@@ -65,8 +65,8 @@ Read `SELLER-SHOWCASE.md`. When a niche in `assets/niches.json` is ready (its he
 - Caption: speak to that niche's sellers ("Boutique chalate hain?"), say what their store gets (store link, COD, POS, one stock count), and add one line making clear it's an example store.
 - A real seller from `assets/sellers.json` may replace a demo store only when the entry records their permission.
 
-**Real store spotlight, every Thursday** (from now on, in place of "Ask Solvexo"): scene `realstore`, `seller` = a key from `assets/sellers.json`, `page` = "books" (catalogue) or "home" (home page), pill "REAL STORE", eyebrow = the seller's niche or "MEET <STORE>", cta "Build yours on Solvexo". Alternate `page` week to week.
-- Caption: introduce the store (from its `about`), name 2–3 of its real products with their real prices from `products`, give its link, and invite sellers in the same niche to build theirs. Never claim the store's sales, orders or results.
+**Real store spotlight, every Thursday** (from now on, in place of "Ask Solvexo"): scene `realstore`, `seller` = a key from `assets/sellers.json` (take turns between sellers; run `node publish.js recent 14` to see who went last), `page` = one of that seller's `pages` (alternate them), pill "REAL STORE", eyebrow = the seller's niche or "MEET <STORE>", cta "Build yours on Solvexo". Alternate `page` week to week.
+- Caption: introduce the store (from its `about`), name 2–3 of its real products with their real prices from `products` (read the seller's `notes` too), give its link, and invite sellers in the same niche to build theirs. Never claim the store's sales, orders or results.
 - If the screenshots in `assets/photos/sellers/<key>/` are older than 60 days, say so in the report so they can be refreshed.
 
 ## Rules
